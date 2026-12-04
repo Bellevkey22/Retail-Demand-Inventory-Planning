@@ -7,7 +7,7 @@ I take two years of real sales transactions from a UK online gift-ware wholesale
 ## Documents
 
 - [Project overview](https://docs.google.com/document/d/1XCbL8Vi4xC_RDUhpoMbgWpIAdq6iT9UPneHUDeSwc9E/view)
-- [Data quality and cleaning summary](https://docs.google.com/document/d/18nK91VOPR7vDYo3TU_J8_YBAEW_7ta_c3ctm-a1OhqU/view) (one page)
+- [Data quality and cleaning summary](https://docs.google.com/document/d/18nK91VOPR7vDYo3TU_J8_YBAEW_7ta_c3ctm-a1OhqU/view) 
 - [Data cleaning log](https://docs.google.com/document/d/1JghaGseoBrX0fZM-T9we4In0gIKlIAWgfjNk1-YmD4k/view)
 - [Q1: Seasonal peak](https://docs.google.com/document/d/177dO7vvcHbi086w1duO2YUBX9krVZQwsPr4RCCGIhJ4/view)
 - [Q2: ABC analysis](https://docs.google.com/document/d/1Yatg6qWbdc4lQBp-va6vLsBERDkvFQFUd2qchK6_Wuw/view)
