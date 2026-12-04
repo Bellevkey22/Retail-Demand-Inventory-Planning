@@ -1,18 +1,27 @@
 # Retail Demand and Inventory Planning
 
- December 2026 · *work in progress*
+· December 2026 · *work in progress*
 
 I take two years of real sales transactions from a UK online gift-ware wholesaler and act as its supply planner: when does demand peak, which products matter most, and how much safety stock do the key products need?
+
+## Documents
+
+- [Project overview](https://docs.google.com/document/d/1XCbL8Vi4xC_RDUhpoMbgWpIAdq6iT9UPneHUDeSwc9E/view)
+- [Data quality and cleaning summary](https://docs.google.com/document/d/18nK91VOPR7vDYo3TU_J8_YBAEW_7ta_c3ctm-a1OhqU/view) (one page)
+- [Data cleaning log](https://docs.google.com/document/d/1JghaGseoBrX0fZM-T9we4In0gIKlIAWgfjNk1-YmD4k/view)
+- [Q1: Seasonal peak](https://docs.google.com/document/d/177dO7vvcHbi086w1duO2YUBX9krVZQwsPr4RCCGIhJ4/view)
+- [Q2: ABC analysis](https://docs.google.com/document/d/1Yatg6qWbdc4lQBp-va6vLsBERDkvFQFUd2qchK6_Wuw/view)
 
 ## Data
 
 - **Source:** [Online Retail II, UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii) (dataset 502, CC BY 4.0). All transactions of a UK-based online retailer, 1 Dec 2009 to 9 Dec 2011.
 - **Size:** 1,067,371 rows, 8 fields (invoice, product code, description, quantity, date, price, customer ID, country).
+- The raw and clean data files are not stored in this repository because of their size. Download the raw file from UCI and run the notebook to recreate the clean file.
 
 ## Workflow
 
 1. **Cleaning (Python, pandas):** `notebooks/Online_Retail_Cleaning.ipynb`
-2. **Analysis (Excel)** 
+2. **Analysis (Excel):** SUMIFS summaries built directly on the clean data, one sheet per question
 3. **Assumptions:** `assumptions/Planning_Assumptions.xlsx`, with lead time, cost and holding-cost figures and their sources
 
 ## 1. Data cleaning
@@ -33,7 +42,7 @@ Result: **1,001,965 clean sales lines**, 4,717 products, 43 countries. The noteb
 
 When I ran the notebook on my own laptop, one count came out 1 higher than expected (6,180 vs 6,179). The cause was tied values being sorted differently on different machines, so I added a fixed tie-break and the result is now the same everywhere.
 
-Details: `docs/Data_Cleaning_Log.pdf` and `docs/Data_Quality_Summary.pdf`.
+Details: see the cleaning log and data quality summary linked above (PDF copies in `docs/`).
 
 ## 2. Findings so far
 
@@ -75,3 +84,11 @@ The data has sales only, with no supplier, cost or stock information, so these a
 - Only two full seasonal cycles are available.
 - Lead time and cost are sector-level assumptions, not this company's figures.
 
+## Repository
+
+```
+notebooks/     cleaning notebook (Python)
+docs/          cleaning log and data quality summary
+assumptions/   sourced planning assumptions (Excel)
+images/        charts from the Excel analysis
+```
