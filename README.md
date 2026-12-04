@@ -12,7 +12,7 @@ I take two years of real sales transactions from a UK online gift-ware wholesale
 ## Workflow
 
 1. **Cleaning (Python, pandas):** `notebooks/Online_Retail_Cleaning.ipynb`
-2. **Analysis (Excel):** 
+2. **Analysis (Excel)** 
 3. **Assumptions:** `assumptions/Planning_Assumptions.xlsx`, with lead time, cost and holding-cost figures and their sources
 
 ## 1. Data cleaning
